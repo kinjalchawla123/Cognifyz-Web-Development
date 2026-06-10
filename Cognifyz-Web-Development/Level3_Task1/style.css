@@ -1,0 +1,21 @@
+body{
+text-align:center;
+font-family:Arial;
+}
+
+.gallery{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.gallery img{
+width:250px;
+cursor:pointer;
+}
+
+.slideshow img{
+width:500px;
+display:none;
+}
